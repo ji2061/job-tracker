@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "counter": 173,
+  "counter": 174,
   "welcomeSent": true,
   "jobs": {
     "web-1x5vi1l": {
@@ -3427,8 +3427,8 @@
       },
       "num": 163,
       "lastSent": 1795075463359,
-      "reminders": 4,
-      "lastReminded": 1795759045621
+      "reminders": 5,
+      "lastReminded": 1795902545245
     },
     "web-1f0iw09": {
       "status": "sent",
@@ -3465,8 +3465,8 @@
       },
       "num": 165,
       "lastSent": 1795388293218,
-      "reminders": 3,
-      "lastReminded": 1795759045787
+      "reminders": 4,
+      "lastReminded": 1795902545396
     },
     "web-szpjj9": {
       "status": "sent",
@@ -3616,7 +3616,26 @@
         "score": 50
       },
       "num": 173,
-      "lastSent": 1795794963020
+      "lastSent": 1795794963020,
+      "reminders": 1,
+      "lastReminded": 1795902545066
+    },
+    "web-w8euv9": {
+      "status": "sent",
+      "firstSeen": 1795902536165,
+      "job": {
+        "id": "web-w8euv9",
+        "title": "Weekend Only jobs in Kingston upon Thames, Greater London - November ...",
+        "company": "cv-library.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Find 76 live Weekend Only jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
+        "url": "https://www.cv-library.co.uk/weekend-only-jobs-in-kingston-upon-thames?jobId=225536547&locationHash=location.2wln3Ynp7H9johxvShwvQ0cs4Lj&search_id=search.01M6VRZM9SKMC95N1MNVFDE29G",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 56
+      },
+      "num": 174,
+      "lastSent": 1795902544281
     }
   }
 }
