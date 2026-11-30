@@ -1,15 +1,15 @@
 {
   "updatedAt": "30 Nov 2026",
   "location": "KT1 3HZ · bus-only · 16+",
-  "note": "Tonight's scrape found nothing new - showing previous results.",
+  "note": "No keys set (REED_API_KEY, ADZUNA_APP_ID + ADZUNA_APP_KEY) - add them as GitHub repo secrets for live results.",
   "jobs": [
     {
-      "id": "web-17d157y",
+      "id": "web-m06rja",
       "title": "Seasonal jobs in Kingston upon Thames, Greater London - November 2026 ...",
       "company": "cv-library.co.uk",
       "location": "Kingston area (web find)",
-      "summary": "Find 231 live Seasonal jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
-      "url": "https://www.cv-library.co.uk/seasonal-jobs-in-kingston-upon-thames?jobId=225766286&locationHash=location.2wln3Ynp7H9johxvShwvQ0cs4Lj&search_id=search.01M6VBS3NM4J644FZ60PNXN4RP",
+      "summary": "Find 213 live Seasonal jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
+      "url": "https://www.cv-library.co.uk/seasonal-jobs-in-kingston-upon-thames?jobId=225841589&locationHash=location.2wln3Ynp7H9johxvShwvQ0cs4Lj&search_id=search.01M7SCA610Z5G0Z7T6E8Y4V0ZS",
       "pay": "See listing",
       "source": "web dork"
     },
@@ -24,22 +24,32 @@
       "source": "web dork"
     },
     {
+      "id": "web-161ql47",
+      "title": "Part time retail jobs in Surbiton, Greater London - Jooble",
+      "company": "uk.jooble.org",
+      "location": "Kingston area (web find)",
+      "summary": "Apply for Part time retail jobs in Surbiton , Greater London. Explore 300.000+ new and current Job vacancies. Competitive salary. Full-time, temporary, and part-time jobs . Fast & Free. Top employers in Surbiton , Greater London. Part time retail jobs is easy to find. Start your new career right now!",
+      "url": "https://uk.jooble.org/jobs-part-time-retail/Surbiton%2C-Greater-London",
+      "pay": "See listing",
+      "source": "web dork"
+    },
+    {
+      "id": "web-1uao82g",
+      "title": "Career For Part Time jobs in Kingston upon Thames, Greater London ...",
+      "company": "cv-library.co.uk",
+      "location": "Kingston area (web find)",
+      "summary": "Find 805 live Career For Part Time jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
+      "url": "https://www.cv-library.co.uk/career-for-part-time-jobs-in-kingston-upon-thames",
+      "pay": "See listing",
+      "source": "web dork"
+    },
+    {
       "id": "web-vf3iqp",
       "title": "Kingston Upon Thames jobs - November 2026 | CV Library",
       "company": "cv-library.co.uk",
       "location": "Kingston area (web find)",
       "summary": "Find 129 live Kingston Upon Thames jobs on www. CV -library.co.uk.",
       "url": "https://www.cv-library.co.uk/kingston-upon-thames-jobs",
-      "pay": "See listing",
-      "source": "web dork"
-    },
-    {
-      "id": "web-1v30h7h",
-      "title": "Full Time jobs in Kingston upon Thames, Greater London - November 2026 ...",
-      "company": "cv-library.co.uk",
-      "location": "Kingston area (web find)",
-      "summary": "Find 2338 live Full Time jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
-      "url": "https://www.cv-library.co.uk/permanent-full-time-jobs-in-kingston-upon-thames?jobId=225841547&locationHash=location.2wln3Ynp7H9johxvShwvQ0cs4Lj&search_id=search.01M7NG7WY786KKXDA5T9N98FH6",
       "pay": "See listing",
       "source": "web dork"
     },
@@ -64,22 +74,12 @@
       "source": "web dork"
     },
     {
-      "id": "web-2stgsa",
-      "title": "113 gardener Jobs in Kingston upon Thames, Greater London | CV-Library",
-      "company": "cv-library.co.uk",
+      "id": "web-1j00rhl",
+      "title": "Lidl Job Search: Find your new job here!",
+      "company": "careers.lidl.co.uk",
       "location": "Kingston area (web find)",
-      "summary": "Find and apply for 113 gardener jobs in Kingston upon Thames , Greater London. Explore opportunities maintaining private gardens, public parks, residential estates and commercial grounds.",
-      "url": "https://www.cv-library.co.uk/gardener-jobs-in-kingston-upon-thames",
-      "pay": "See listing",
-      "source": "web dork"
-    },
-    {
-      "id": "web-e377i7",
-      "title": "Jobs in Tolworth | Reed.co.uk",
-      "company": "reed.co.uk",
-      "location": "Kingston area (web find)",
-      "summary": "Find jobs in Tolworth with Reed.co.uk. Discover vacancies on offer, in and around Tolworth , helping you Mondays.",
-      "url": "https://www.reed.co.uk/jobs/jobs-in-tolworth",
+      "summary": "Retail Operations Graduate Management Programme 0.1 miles away Lidl GB Tolworth Head Office, Lidl House, 14 Kingston Road, Surbiton , Full Time Student & Graduate £40,000 per annum*",
+      "url": "https://careers.lidl.co.uk/jobsearch?page=1&sort_field=location.distance&sort_order=asc&baseSearch=%7B%22location%22:%7B%22midPointName%22:%22Surbiton,+Greater+London%22,%22latitude%22:51.3763,%22longitude%22:-0.2791,%22max_distance%22:%222%22%7D%7D",
       "pay": "See listing",
       "source": "web dork"
     }
