@@ -3465,8 +3465,8 @@
       },
       "num": 165,
       "lastSent": 1795388293218,
-      "reminders": 5,
-      "lastReminded": 1796002191311
+      "reminders": 6,
+      "lastReminded": 1796206591459
     },
     "web-szpjj9": {
       "status": "sent",
@@ -3484,8 +3484,8 @@
       },
       "num": 166,
       "lastSent": 1795388293717,
-      "reminders": 5,
-      "lastReminded": 1796033873835
+      "reminders": 6,
+      "lastReminded": 1796206591622
     },
     "web-bg4nev": {
       "status": "sent",
@@ -3654,7 +3654,9 @@
         "score": 58
       },
       "num": 175,
-      "lastSent": 1796081374044
+      "lastSent": 1796081374044,
+      "reminders": 1,
+      "lastReminded": 1796206590760
     }
   }
 }
