@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2 Dec 2026",
+  "updatedAt": "3 Dec 2026",
   "location": "KT1 3HZ · bus-only · 16+",
-  "note": "Tonight's scrape found nothing new - showing previous results.",
+  "note": "No keys set (REED_API_KEY, ADZUNA_APP_ID + ADZUNA_APP_KEY) - add them as GitHub repo secrets for live results.",
   "jobs": [
     {
       "id": "web-1x5vi1l",
@@ -14,11 +14,31 @@
       "source": "web dork"
     },
     {
+      "id": "web-rl35zo",
+      "title": "Christmas day jobs in Kingston upon Thames, Greater London",
+      "company": "uk.jooble.org",
+      "location": "Kingston area (web find)",
+      "summary": "Apply for Christmas day jobs in Kingston upon Thames , Greater London. Explore 380.000+ new and current Job vacancies. Competitive salary. Full-time, temporary, and part-time jobs . Fast & Free. Top employers in Kingston upon Thames , Greater London. Christmas day jobs is easy to find. Start your new career right now!",
+      "url": "https://uk.jooble.org/jobs-christmas-day/Kingston-upon-Thames%2C-Greater-London",
+      "pay": "See listing",
+      "source": "web dork"
+    },
+    {
+      "id": "web-1559yf9",
+      "title": "Christmas Customer Assistant - Food - Tolworth Simply Food",
+      "company": "jobs.marksandspencer.com",
+      "location": "Kingston area (web find)",
+      "summary": "Christmas Customer Assistant - Food - Tolworth Simply Food In Store Tolworth Surbiton , Greater London Part Time Temporary Contract end date: 26/12/2026",
+      "url": "https://jobs.marksandspencer.com/job-search/in-store/surbiton-greater-london/christmas-customer-assistant-food-tolworth-simply-food/300008385010503",
+      "pay": "See listing",
+      "source": "web dork"
+    },
+    {
       "id": "web-1izfc4f",
       "title": "christmas temporary jobs in kingston upon thames",
       "company": "simplyhired.co.uk",
       "location": "Kingston area (web find)",
-      "summary": "Discover 115 Christmas temporary job opportunities in Kingston Upon Thames . Apply today to advance your career with top employers.",
+      "summary": "Discover 104 Christmas temporary job opportunities in Kingston Upon Thames . Apply today to advance your career with top employers.",
       "url": "https://www.simplyhired.co.uk/search?q=christmas+temporary&l=kingston+upon+thames",
       "pay": "See listing",
       "source": "web dork"
@@ -35,10 +55,10 @@
     },
     {
       "id": "web-13wdlfz",
-      "title": "154 Temporary christmas jobs in Kingston upon Thames, England",
+      "title": "156 Temporary christmas jobs in Kingston upon Thames, England",
       "company": "glassdoor.co.uk",
       "location": "Kingston area (web find)",
-      "summary": "Search Temporary christmas jobs in Kingston upon Thames , England with company ratings and salaries. 154 open jobs for Temporary christmas in Kingston upon Thames .",
+      "summary": "Search Temporary christmas jobs in Kingston upon Thames , England with company ratings and salaries. 156 open jobs for Temporary christmas in Kingston upon Thames .",
       "url": "https://www.glassdoor.co.uk/Job/kingston-upon-thames-temporary-christmas-job-jobs-SRCH_IL.0,20_IC3288244_KO21,44.htm",
       "pay": "See listing",
       "source": "web dork"
@@ -74,32 +94,12 @@
       "source": "web dork"
     },
     {
-      "id": "web-161ql47",
-      "title": "Part time retail jobs in Surbiton, Greater London - Jooble",
-      "company": "uk.jooble.org",
-      "location": "Kingston area (web find)",
-      "summary": "Apply for Part time retail jobs in Surbiton , Greater London. Explore 326.000+ new and current Job vacancies. Competitive salary. Full-time, temporary, and part-time jobs . Fast & Free. Top employers in Surbiton , Greater London. Part time retail jobs is easy to find. Start your new career right now!",
-      "url": "https://uk.jooble.org/jobs-part-time-retail/Surbiton%2C-Greater-London",
-      "pay": "See listing",
-      "source": "web dork"
-    },
-    {
       "id": "web-1icbwml",
       "title": "Christmas Temporary Job in Kingston upon Thames (with Salaries ... - Indeed",
       "company": "uk.indeed.com",
       "location": "Kingston area (web find)",
       "summary": "217 Christmas Temporary jobs available in Kingston upon Thames on Indeed.com. Apply to Majestic Wine Warehouses, YoungCapital, Pandora Jewelry and more companies!",
       "url": "https://uk.indeed.com/q-christmas-temporary-l-kingston-upon-thames-jobs.html?vjk=318d48d1f18336ff",
-      "pay": "See listing",
-      "source": "web dork"
-    },
-    {
-      "id": "web-z71rjb",
-      "title": "Christmas Job in Kingston upon Thames (with Salaries) - Indeed",
-      "company": "uk.indeed.com",
-      "location": "Kingston area (web find)",
-      "summary": "Apply to Christmas jobs now hiring in Kingston upon Thames on Indeed.com, the worlds largest job site.",
-      "url": "https://uk.indeed.com/q-christmas-jobs-l-kingston-upon-thames-jobs.html?vjk=d241c9dfc9cc8afe",
       "pay": "See listing",
       "source": "web dork"
     },
