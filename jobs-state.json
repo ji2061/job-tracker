@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "counter": 175,
+  "counter": 178,
   "welcomeSent": true,
   "jobs": {
     "web-1x5vi1l": {
@@ -3560,8 +3560,8 @@
       },
       "num": 170,
       "lastSent": 1795649023214,
-      "reminders": 4,
-      "lastReminded": 1796126426274
+      "reminders": 5,
+      "lastReminded": 1796371947884
     },
     "web-1lp5hul": {
       "status": "sent",
@@ -3617,8 +3617,8 @@
       },
       "num": 173,
       "lastSent": 1795794963020,
-      "reminders": 3,
-      "lastReminded": 1796126427839
+      "reminders": 4,
+      "lastReminded": 1796371948261
     },
     "web-w8euv9": {
       "status": "sent",
@@ -3636,8 +3636,8 @@
       },
       "num": 174,
       "lastSent": 1795902544281,
-      "reminders": 2,
-      "lastReminded": 1796126427544
+      "reminders": 3,
+      "lastReminded": 1796371948059
     },
     "web-161ql47": {
       "status": "sent",
@@ -3657,6 +3657,57 @@
       "lastSent": 1796081374044,
       "reminders": 1,
       "lastReminded": 1796206590760
+    },
+    "web-judhmf": {
+      "status": "sent",
+      "firstSeen": 1796371935813,
+      "job": {
+        "id": "web-judhmf",
+        "title": "13 acquisitions allocations manager temporary accommodation OR ...",
+        "company": "cv-library.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Find and apply for 13 acquisitions allocations manager temporary accommodation OR acquisitions allocations manager accommodation jobs in Kingston upon Thames , Greater London. Explore short-term, seasonal and temporary-to-permanent opportunities across different industries.",
+        "url": "https://www.cv-library.co.uk/acquisitions-allocations-manager-temporary-accommodation-jobs-in-kingston-upon-thames",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 67
+      },
+      "num": 176,
+      "lastSent": 1796371945956
+    },
+    "web-zybmpv": {
+      "status": "sent",
+      "firstSeen": 1796371935813,
+      "job": {
+        "id": "web-zybmpv",
+        "title": "Christmas And Seasonal jobs in Twickenham - CV Library",
+        "company": "cv-library.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Safeguarding Coordinator Posted 19th Nov by Kingston College KT2, Kingston upon Thames , Greater London (3 miles) £40,972 - £49,191 per annum Permanent Featured",
+        "url": "https://www.cv-library.co.uk/christmas-and-seasonal-jobs-in-twickenham",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 65
+      },
+      "num": 177,
+      "lastSent": 1796371947371
+    },
+    "web-10335a2": {
+      "status": "sent",
+      "firstSeen": 1796371935813,
+      "job": {
+        "id": "web-10335a2",
+        "title": "421 office assistant 3 days a week Jobs in Kingston upon Thames ...",
+        "company": "cv-library.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Browse 421 office assistant 3 days a week jobs in Kingston upon Thames , Greater London on CV -Library. Find flexible, short-term and temp-to-perm opportunities. Upload your CV and apply today.",
+        "url": "https://www.cv-library.co.uk/temporary-office-assistant-3-days-a-week-jobs-in-kingston-upon-thames",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 50
+      },
+      "num": 178,
+      "lastSent": 1796371947643
     }
   }
 }
