@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "counter": 178,
+  "counter": 180,
   "welcomeSent": true,
   "jobs": {
     "web-1x5vi1l": {
@@ -3579,8 +3579,8 @@
       },
       "num": 171,
       "lastSent": 1795737413755,
-      "reminders": 4,
-      "lastReminded": 1796301863414
+      "reminders": 5,
+      "lastReminded": 1796404296377
     },
     "web-14inss1": {
       "status": "sent",
@@ -3598,18 +3598,18 @@
       },
       "num": 172,
       "lastSent": 1795737414110,
-      "reminders": 4,
-      "lastReminded": 1796301863978
+      "reminders": 5,
+      "lastReminded": 1796404296556
     },
     "web-2stgsa": {
       "status": "sent",
       "firstSeen": 1795794954284,
       "job": {
         "id": "web-2stgsa",
-        "title": "113 gardener Jobs in Kingston upon Thames, Greater London | CV-Library",
+        "title": "139 gardener Jobs in Kingston upon Thames, Greater London | CV-Library",
         "company": "cv-library.co.uk",
         "location": "Kingston area (web find)",
-        "summary": "Find and apply for 113 gardener jobs in Kingston upon Thames , Greater London. Explore opportunities maintaining private gardens, public parks, residential estates and commercial grounds.",
+        "summary": "Find and apply for 139 gardener jobs in Kingston upon Thames , Greater London. Explore opportunities maintaining private gardens, public parks, residential estates and commercial grounds.",
         "url": "https://www.cv-library.co.uk/gardener-jobs-in-kingston-upon-thames",
         "pay": "See listing",
         "source": "web dork",
@@ -3655,8 +3655,8 @@
       },
       "num": 175,
       "lastSent": 1796081374044,
-      "reminders": 1,
-      "lastReminded": 1796206590760
+      "reminders": 2,
+      "lastReminded": 1796404296188
     },
     "web-judhmf": {
       "status": "sent",
@@ -3708,6 +3708,40 @@
       },
       "num": 178,
       "lastSent": 1796371947643
+    },
+    "web-184t2mf": {
+      "status": "sent",
+      "firstSeen": 1796404286675,
+      "job": {
+        "id": "web-184t2mf",
+        "title": "6 housing needs manager domestic abuse temp north london OR housing ...",
+        "company": "cv-library.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Find and apply for 6 housing needs manager domestic abuse temp north london OR housing needs manager domestic abuse north london jobs in Kingston upon Thames , Greater London. Explore short-term, seasonal and temporary-to-permanent opportunities across different industries.",
+        "url": "https://www.cv-library.co.uk/housing-needs-manager-domestic-abuse-temp-north-london-jobs-in-kingston-upon-thames",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 67
+      },
+      "num": 179,
+      "lastSent": 1796404295429
+    },
+    "web-1oxht6j": {
+      "status": "sent",
+      "firstSeen": 1796404286675,
+      "job": {
+        "id": "web-1oxht6j",
+        "title": "Christmas Jobs in Surbiton Hill - Updated Daily - Totaljobs",
+        "company": "totaljobs.com",
+        "location": "Kingston area (web find)",
+        "summary": "196 Christmas jobs in Surbiton Hill on totaljobs. Get instant job matches for companies hiring now for Christmas jobs in Surbiton Hill like Nursery, Management, Driving and more. We&#x27;ll get you noticed.",
+        "url": "https://www.totaljobs.com/jobs/christmas/in-surbiton-hill",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 55
+      },
+      "num": 180,
+      "lastSent": 1796404296007
     }
   }
 }
