@@ -1,7 +1,7 @@
 {
-  "updatedAt": "5 Dec 2026",
+  "updatedAt": "6 Dec 2026",
   "location": "KT1 3HZ · bus-only · 16+",
-  "note": "Tonight's scrape found nothing new - showing previous results.",
+  "note": "No keys set (REED_API_KEY, ADZUNA_APP_ID + ADZUNA_APP_KEY) - add them as GitHub repo secrets for live results.",
   "jobs": [
     {
       "id": "web-1x5vi1l",
@@ -18,7 +18,7 @@
       "title": "Christmas day jobs in Kingston upon Thames, Greater London",
       "company": "uk.jooble.org",
       "location": "Kingston area (web find)",
-      "summary": "Apply for Christmas day jobs in Kingston upon Thames , Greater London. Explore 335.000+ new and current Job vacancies. Competitive salary. Full-time, temporary, and part-time jobs . Fast & Free. Top employers in Kingston upon Thames , Greater London. Christmas day jobs is easy to find. Start your new career right now!",
+      "summary": "Apply for Christmas day jobs in Kingston upon Thames , Greater London. Explore 344.000+ new and current Job vacancies. Competitive salary. Full-time, temporary, and part-time jobs . Fast & Free. Top employers in Kingston upon Thames , Greater London. Christmas day jobs is easy to find. Start your new career right now!",
       "url": "https://uk.jooble.org/jobs-christmas-day/Kingston-upon-Thames%2C-Greater-London",
       "pay": "See listing",
       "source": "web dork"
@@ -45,10 +45,10 @@
     },
     {
       "id": "web-13wdlfz",
-      "title": "156 Temporary christmas jobs in Kingston upon Thames, England",
+      "title": "99 Temporary christmas jobs in Kingston upon Thames, England",
       "company": "glassdoor.co.uk",
       "location": "Kingston area (web find)",
-      "summary": "Search Temporary christmas jobs in Kingston upon Thames , England with company ratings and salaries. 156 open jobs for Temporary christmas in Kingston upon Thames .",
+      "summary": "Search Temporary christmas jobs in Kingston upon Thames , England with company ratings and salaries. 99 open jobs for Temporary christmas in Kingston upon Thames .",
       "url": "https://www.glassdoor.co.uk/Job/kingston-upon-thames-temporary-christmas-job-jobs-SRCH_IL.0,20_IC3288244_KO21,44.htm",
       "pay": "See listing",
       "source": "web dork"
