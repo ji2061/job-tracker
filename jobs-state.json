@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "counter": 180,
+  "counter": 182,
   "welcomeSent": true,
   "jobs": {
     "web-1x5vi1l": {
@@ -930,7 +930,7 @@
         "title": "Painter And Decorator jobs in Kingston upon Thames, Greater London ...",
         "company": "cv-library.co.uk",
         "location": "Kingston area (web find)",
-        "summary": "Find 21 live Painter And Decorator jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
+        "summary": "Find 22 live Painter And Decorator jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
         "url": "https://www.cv-library.co.uk/painter-and-decorator-jobs-in-kingston-upon-thames",
         "pay": "See listing",
         "source": "web dork",
@@ -3606,10 +3606,10 @@
       "firstSeen": 1795794954284,
       "job": {
         "id": "web-2stgsa",
-        "title": "139 gardener Jobs in Kingston upon Thames, Greater London | CV-Library",
+        "title": "141 gardener Jobs in Kingston upon Thames, Greater London | CV-Library",
         "company": "cv-library.co.uk",
         "location": "Kingston area (web find)",
-        "summary": "Find and apply for 139 gardener jobs in Kingston upon Thames , Greater London. Explore opportunities maintaining private gardens, public parks, residential estates and commercial grounds.",
+        "summary": "Find and apply for 141 gardener jobs in Kingston upon Thames , Greater London. Explore opportunities maintaining private gardens, public parks, residential estates and commercial grounds.",
         "url": "https://www.cv-library.co.uk/gardener-jobs-in-kingston-upon-thames",
         "pay": "See listing",
         "source": "web dork",
@@ -3731,8 +3731,8 @@
       },
       "num": 179,
       "lastSent": 1796404295429,
-      "reminders": 1,
-      "lastReminded": 1796509476845
+      "reminders": 2,
+      "lastReminded": 1796609323482
     },
     "web-1oxht6j": {
       "status": "sent",
@@ -3750,8 +3750,42 @@
       },
       "num": 180,
       "lastSent": 1796404296007,
-      "reminders": 1,
-      "lastReminded": 1796509478043
+      "reminders": 2,
+      "lastReminded": 1796609323671
+    },
+    "web-1cv4j45": {
+      "status": "sent",
+      "firstSeen": 1796609313898,
+      "job": {
+        "id": "web-1cv4j45",
+        "title": "Christmas Jobs in Surbiton - Updated Daily - Totaljobs",
+        "company": "totaljobs.com",
+        "location": "Kingston area (web find)",
+        "summary": "138 Christmas jobs in Surbiton on totaljobs. Get instant job matches for companies hiring now for Christmas jobs in Surbiton like Management, Sales Advising, Nursery and more. We&#x27;ll get you noticed.",
+        "url": "https://www.totaljobs.com/jobs/christmas/in-surbiton",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 55
+      },
+      "num": 181,
+      "lastSent": 1796609322326
+    },
+    "web-qgby9d": {
+      "status": "sent",
+      "firstSeen": 1796609313898,
+      "job": {
+        "id": "web-qgby9d",
+        "title": "Accounts Receivable jobs in Kingston upon Thames, Greater London",
+        "company": "cv-library.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Find 37 live Accounts Receivable jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
+        "url": "https://www.cv-library.co.uk/accounts-receivable-jobs-in-kingston-upon-thames",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 50
+      },
+      "num": 182,
+      "lastSent": 1796609323331
     }
   }
 }
