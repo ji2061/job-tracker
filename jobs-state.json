@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "counter": 182,
+  "counter": 183,
   "welcomeSent": true,
   "jobs": {
     "web-1x5vi1l": {
@@ -3731,8 +3731,8 @@
       },
       "num": 179,
       "lastSent": 1796404295429,
-      "reminders": 2,
-      "lastReminded": 1796609323482
+      "reminders": 3,
+      "lastReminded": 1796729079247
     },
     "web-1oxht6j": {
       "status": "sent",
@@ -3768,7 +3768,9 @@
         "score": 55
       },
       "num": 181,
-      "lastSent": 1796609322326
+      "lastSent": 1796609322326,
+      "reminders": 1,
+      "lastReminded": 1796729078837
     },
     "web-qgby9d": {
       "status": "sent",
@@ -3785,7 +3787,26 @@
         "score": 50
       },
       "num": 182,
-      "lastSent": 1796609323331
+      "lastSent": 1796609323331,
+      "reminders": 1,
+      "lastReminded": 1796729079052
+    },
+    "web-veivyb": {
+      "status": "sent",
+      "firstSeen": 1796729064849,
+      "job": {
+        "id": "web-veivyb",
+        "title": "Healthcare jobs in Kingston upon Thames, Greater London - December 2026 ...",
+        "company": "cv-library.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Find 1099 live Healthcare jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
+        "url": "https://www.cv-library.co.uk/healthcare-jobs-in-kingston-upon-thames",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 50
+      },
+      "num": 183,
+      "lastSent": 1796729077992
     }
   }
 }
