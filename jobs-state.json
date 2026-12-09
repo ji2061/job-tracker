@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "counter": 184,
+  "counter": 185,
   "welcomeSent": true,
   "jobs": {
     "web-1x5vi1l": {
@@ -3685,7 +3685,7 @@
         "title": "Christmas And Seasonal jobs in Twickenham - CV Library",
         "company": "cv-library.co.uk",
         "location": "Kingston area (web find)",
-        "summary": "Safeguarding Coordinator Posted 19th Nov by Kingston College KT2, Kingston upon Thames , Greater London (3 miles) £40,972 - £49,191 per annum Permanent Featured",
+        "summary": "Safeguarding Coordinator Posted 19th Nov by Kingston College KT2, Kingston upon Thames , Greater London (3 miles) £40,972 - £49,191 per annum Permanent",
         "url": "https://www.cv-library.co.uk/christmas-and-seasonal-jobs-in-twickenham",
         "pay": "See listing",
         "source": "web dork",
@@ -3769,8 +3769,8 @@
       },
       "num": 181,
       "lastSent": 1796609322326,
-      "reminders": 1,
-      "lastReminded": 1796729078837
+      "reminders": 2,
+      "lastReminded": 1796853391614
     },
     "web-qgby9d": {
       "status": "sent",
@@ -3788,8 +3788,8 @@
       },
       "num": 182,
       "lastSent": 1796609323331,
-      "reminders": 1,
-      "lastReminded": 1796729079052
+      "reminders": 2,
+      "lastReminded": 1796853391883
     },
     "web-veivyb": {
       "status": "sent",
@@ -3806,7 +3806,9 @@
         "score": 50
       },
       "num": 183,
-      "lastSent": 1796729077992
+      "lastSent": 1796729077992,
+      "reminders": 1,
+      "lastReminded": 1796853391385
     },
     "web-9js9yq": {
       "status": "sent",
@@ -3824,6 +3826,23 @@
       },
       "num": 184,
       "lastSent": 1796799459193
+    },
+    "web-pi8ail": {
+      "status": "sent",
+      "firstSeen": 1796853382059,
+      "job": {
+        "id": "web-pi8ail",
+        "title": "Construction jobs in Kingston upon Thames - CV-Library",
+        "company": "cv-library.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Find 3,585 live Construction jobs in Kingston upon Thames on CV -Library. 930 employers advertising these jobs now! Voted Best Generalist Job Board.",
+        "url": "https://www.cv-library.co.uk/construction-jobs-in-kingston-upon-thames",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 50
+      },
+      "num": 185,
+      "lastSent": 1796853390654
     }
   }
 }
