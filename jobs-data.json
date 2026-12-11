@@ -1,7 +1,7 @@
 {
-  "updatedAt": "10 Dec 2026",
+  "updatedAt": "11 Dec 2026",
   "location": "KT1 3HZ · bus-only · 16+",
-  "note": "Tonight's scrape found nothing new - showing previous results.",
+  "note": "No keys set (REED_API_KEY, ADZUNA_APP_ID + ADZUNA_APP_KEY) - add them as GitHub repo secrets for live results.",
   "jobs": [
     {
       "id": "web-17d157y",
@@ -24,16 +24,6 @@
       "source": "web dork"
     },
     {
-      "id": "web-zybmpv",
-      "title": "Christmas And Seasonal jobs in Twickenham - CV Library",
-      "company": "cv-library.co.uk",
-      "location": "Kingston area (web find)",
-      "summary": "Safeguarding Coordinator Posted 19th Nov by Kingston College KT2, Kingston upon Thames , Greater London (3 miles) £40,972 - £49,191 per annum Permanent",
-      "url": "https://www.cv-library.co.uk/christmas-and-seasonal-jobs-in-twickenham",
-      "pay": "See listing",
-      "source": "web dork"
-    },
-    {
       "id": "web-1cb564g",
       "title": "Jobs in Kingston upon Thames, Greater London - CV-Library",
       "company": "cv-library.co.uk",
@@ -48,7 +38,7 @@
       "title": "Healthcare jobs in Kingston upon Thames, Greater London - December 2026 ...",
       "company": "cv-library.co.uk",
       "location": "Kingston area (web find)",
-      "summary": "Find 1099 live Healthcare jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
+      "summary": "Find 1073 live Healthcare jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
       "url": "https://www.cv-library.co.uk/healthcare-jobs-in-kingston-upon-thames",
       "pay": "See listing",
       "source": "web dork"
