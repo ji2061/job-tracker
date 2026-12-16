@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "counter": 185,
+  "counter": 190,
   "welcomeSent": true,
   "jobs": {
     "web-1x5vi1l": {
@@ -1231,10 +1231,10 @@
       "firstSeen": 1792645528335,
       "job": {
         "id": "web-19akmeh",
-        "title": "Entry Level jobs in Kingston upon Thames, Greater London",
+        "title": "Entry Level jobs in Kingston upon Thames, Greater London - December ...",
         "company": "cv-library.co.uk",
         "location": "Kingston area (web find)",
-        "summary": "Find 6 live Entry Level jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
+        "summary": "Find 9 live Entry Level jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
         "url": "https://www.cv-library.co.uk/entry-level-jobs-in-kingston-upon-thames",
         "pay": "See listing",
         "source": "web dork",
@@ -3799,7 +3799,7 @@
         "title": "Healthcare jobs in Kingston upon Thames, Greater London - December 2026 ...",
         "company": "cv-library.co.uk",
         "location": "Kingston area (web find)",
-        "summary": "Find 1054 live Healthcare jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
+        "summary": "Find 1064 live Healthcare jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
         "url": "https://www.cv-library.co.uk/healthcare-jobs-in-kingston-upon-thames",
         "pay": "See listing",
         "source": "web dork",
@@ -3807,8 +3807,8 @@
       },
       "num": 183,
       "lastSent": 1796729077992,
-      "reminders": 4,
-      "lastReminded": 1797303357002
+      "reminders": 5,
+      "lastReminded": 1797414866929
     },
     "web-9js9yq": {
       "status": "sent",
@@ -3845,8 +3845,108 @@
       },
       "num": 185,
       "lastSent": 1796853390654,
-      "reminders": 3,
-      "lastReminded": 1797303355617
+      "reminders": 4,
+      "lastReminded": 1797414866762
+    },
+    "web-zsxnbs": {
+      "status": "sent",
+      "firstSeen": 1797414852626,
+      "job": {
+        "id": "web-zsxnbs",
+        "title": "Seasonal jobs in Kingston upon Thames, Greater London - October 2026 ...",
+        "company": "cv-library.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Find 238 live Seasonal jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
+        "url": "https://www.cv-library.co.uk/seasonal-jobs-in-kingston-upon-thames?jobId=225716698&locationHash=location.2wln3Ynp7H9johxvShwvQ0cs4Lj&search_id=search.01M5E4MBHVA29QG7CA3278A5DK",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 65
+      },
+      "num": 186,
+      "lastSent": 1797414865205
+    },
+    "web-slyio3": {
+      "status": "sent",
+      "firstSeen": 1797414852626,
+      "job": {
+        "id": "web-slyio3",
+        "title": "DCK hiring Christmas Retail Associate Job in Kingston upon Thames ...",
+        "company": "glassdoor.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Role Title - Christmas Retail Associate - Kingston - 15 hours per week Due to the nature of the role, please ensure you ... See this and similar jobs on Glassdoor",
+        "url": "https://www.glassdoor.co.uk/job-listing/christmas-retail-associate-dck-JV_IC3288244_KO0,26_KE27,30.htm?jl=1010272001095",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 65
+      },
+      "num": 187,
+      "lastSent": 1797414865582
+    },
+    "web-2lzrf0": {
+      "status": "sent",
+      "firstSeen": 1797414852626,
+      "job": {
+        "id": "web-2lzrf0",
+        "title": "benugo hiring Team Member Job in Kingston upon Thames, England | Glassdoor",
+        "company": "glassdoor.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Kingston upon Thames , England £12.00 - £12.71 Per hour (Employer provided) Easy Apply 6d Wolverine Worldwide 3.4 Seasonal Store Assistant Kingston upon Thames , England Kingston upon Thames , England 30d+ Reiss 3.2 Seasonal Sales Associate | Christmas Kingston upon Thames , England Easy Apply 30d+ Albert 3.5 Team Member Kingston upon Thames ...",
+        "url": "https://www.glassdoor.co.uk/job-listing/team-member-benugo-JV_IC3288244_KO0,11_KE12,18.htm?jl=1010327676399",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 65
+      },
+      "num": 188,
+      "lastSent": 1797414865866
+    },
+    "web-x71tkm": {
+      "status": "sent",
+      "firstSeen": 1797414852626,
+      "job": {
+        "id": "web-x71tkm",
+        "title": "Retail Advisor, 38hrs, Kingston Upon Thames",
+        "company": "glassdoor.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Kingston upon Thames , England £8.00 - £12.71 Per hour (Employer provided) Easy Apply Thule Outdoor Limited Sales Associate Kingston upon Thames , England £14.00 Per hour Easy Apply NEXT 3.5 Team Member Kingston upon Thames , England £8.28 - £12.71 Per hour (Employer provided) Reiss 3.2 Seasonal Sales Associate | Christmas Kingston upon ...",
+        "url": "https://www.glassdoor.co.uk/job-listing/retail-advisor-38hrs-kingston-upon-thames-virgin-media-JV_IC3288244_KO0,41_KE42,54.htm?jl=1010337833505",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 65
+      },
+      "num": 189,
+      "lastSent": 1797414866142
+    },
+    "web-4rr7of": {
+      "status": "sent",
+      "firstSeen": 1797414852626,
+      "job": {
+        "id": "web-4rr7of",
+        "title": "1,455 Shop assistant jobs in Kingston upon Thames, England",
+        "company": "glassdoor.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Search Shop assistant jobs in Kingston upon Thames , England with company ratings and salaries. 1,455 open jobs for Shop assistant in Kingston upon Thames .",
+        "url": "https://www.glassdoor.co.uk/Job/kingston-upon-thames-england-shop-assistant-jobs-SRCH_IL.0,28_IC3288244_KO29,43.htm",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 50
+      },
+      "num": 190,
+      "lastSent": 1797414866417
+    },
+    "web-24egz0": {
+      "status": "new",
+      "firstSeen": 1797414852626,
+      "job": {
+        "id": "web-24egz0",
+        "title": "222,675 Kingston upon Thames, England jobs - Glassdoor",
+        "company": "glassdoor.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Search jobs in Kingston upon Thames , England. Get the right job in Kingston upon Thames with company ratings and salaries. 222,675 open jobs in Kingston upon Thames . Get hired!",
+        "url": "https://www.glassdoor.co.uk/Job/kingston-upon-thames-jobs-SRCH_IL.0,20_IC3288244.htm",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 50
+      }
     }
   }
 }
