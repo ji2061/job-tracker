@@ -3863,7 +3863,9 @@
         "score": 65
       },
       "num": 186,
-      "lastSent": 1797414865205
+      "lastSent": 1797414865205,
+      "reminders": 1,
+      "lastReminded": 1797517824049
     },
     "web-slyio3": {
       "status": "sent",
@@ -3880,7 +3882,9 @@
         "score": 65
       },
       "num": 187,
-      "lastSent": 1797414865582
+      "lastSent": 1797414865582,
+      "reminders": 1,
+      "lastReminded": 1797517825744
     },
     "web-2lzrf0": {
       "status": "sent",
@@ -3897,7 +3901,9 @@
         "score": 65
       },
       "num": 188,
-      "lastSent": 1797414865866
+      "lastSent": 1797414865866,
+      "reminders": 1,
+      "lastReminded": 1797517826217
     },
     "web-x71tkm": {
       "status": "sent",
