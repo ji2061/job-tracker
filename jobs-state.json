@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "counter": 191,
+  "counter": 192,
   "welcomeSent": true,
   "jobs": {
     "web-1x5vi1l": {
@@ -11,7 +11,7 @@
         "title": "Temporary christmas jobs in Kingston upon Thames, Greater London",
         "company": "uk.jooble.org",
         "location": "Kingston area (web find)",
-        "summary": "2,487+ Temporary christmas jobs in Kingston upon Thames , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
+        "summary": "2,512+ Temporary christmas jobs in Kingston upon Thames , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
         "url": "https://uk.jooble.org/jobs-temporary-christmas/Kingston-upon-Thames%2C-Greater-London",
         "pay": "See listing",
         "source": "web dork",
@@ -3845,8 +3845,8 @@
       },
       "num": 185,
       "lastSent": 1796853390654,
-      "reminders": 5,
-      "lastReminded": 1797535585739
+      "reminders": 6,
+      "lastReminded": 1797634529962
     },
     "web-zsxnbs": {
       "status": "sent",
@@ -3921,8 +3921,8 @@
       },
       "num": 189,
       "lastSent": 1797414866142,
-      "reminders": 1,
-      "lastReminded": 1797535585198
+      "reminders": 2,
+      "lastReminded": 1797634529659
     },
     "web-4rr7of": {
       "status": "sent",
@@ -3940,8 +3940,8 @@
       },
       "num": 190,
       "lastSent": 1797414866417,
-      "reminders": 1,
-      "lastReminded": 1797535585562
+      "reminders": 2,
+      "lastReminded": 1797634529818
     },
     "web-24egz0": {
       "status": "sent",
@@ -3961,6 +3961,23 @@
       "lastSent": 1797450134155,
       "reminders": 1,
       "lastReminded": 1797548157625
+    },
+    "web-2xhl5d": {
+      "status": "sent",
+      "firstSeen": 1797634518124,
+      "job": {
+        "id": "web-2xhl5d",
+        "title": "Christmas jobs in Kingston upon Thames, Greater London",
+        "company": "uk.jooble.org",
+        "location": "Kingston area (web find)",
+        "summary": "Apply for Christmas jobs in Kingston upon Thames , Greater London. Explore 355.000+ new and current Job vacancies. Competitive salary. Full-time, temporary, and part-time jobs . Fast & Free. Top employers in Kingston upon Thames , Greater London. Christmas jobs is easy to find. Start your new career right now!",
+        "url": "https://uk.jooble.org/jobs-christmas/kingston%20upon%20thames%2c%20greater%20london",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 73
+      },
+      "num": 192,
+      "lastSent": 1797634529004
     }
   }
 }
