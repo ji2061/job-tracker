@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "counter": 196,
+  "counter": 197,
   "welcomeSent": true,
   "jobs": {
     "web-1x5vi1l": {
@@ -11,7 +11,7 @@
         "title": "Temporary christmas jobs in Kingston upon Thames, Greater London",
         "company": "uk.jooble.org",
         "location": "Kingston area (web find)",
-        "summary": "2,512+ Temporary christmas jobs in Kingston upon Thames , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
+        "summary": "2,320+ Temporary christmas jobs in Kingston upon Thames , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
         "url": "https://uk.jooble.org/jobs-temporary-christmas/Kingston-upon-Thames%2C-Greater-London",
         "pay": "See listing",
         "source": "web dork",
@@ -2561,10 +2561,10 @@
       "firstSeen": 1794080779837,
       "job": {
         "id": "web-vzvjkc",
-        "title": "Christmas temp jobs in Kingston upon Thames, Greater London",
+        "title": "Urgent! Christmas temp jobs in Kingston upon Thames, Greater ... - Jooble",
         "company": "uk.jooble.org",
         "location": "Kingston area (web find)",
-        "summary": "2,708+ Christmas temp jobs in Kingston upon Thames , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
+        "summary": "2,512+ Christmas temp jobs in Kingston upon Thames , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
         "url": "https://uk.jooble.org/jobs-christmas-temp/kingston-upon-thames%2C-greater-london",
         "pay": "See listing",
         "source": "web dork",
@@ -4048,6 +4048,23 @@
       },
       "num": 196,
       "lastSent": 1797778545113
+    },
+    "web-1w2fesr": {
+      "status": "sent",
+      "firstSeen": 1797793024156,
+      "job": {
+        "id": "web-1w2fesr",
+        "title": "Job vacancy: Recovery Support Worker, South West London and St George&#x27;s ...",
+        "company": "healthjobsuk.com",
+        "location": "Kingston area (web find)",
+        "summary": "South West London and St George&#x27;s Mental Health NHS Trust has a rich history, well-established community links and an international reputation. We provide a full range of local mental health services to the Kingston, Merton, Richmond, Sutton and Wandsworth London boroughs, as well as specialist forensic mental health services, including specialised services such as national deaf adults and ...",
+        "url": "https://www.healthjobsuk.com/job/UK/London/Tolworth/South_West_London_St_Georges_Mental_Health_NHS_Trust/Integrated_Recovery_Hub/Integrated_Recovery_Hub-v8503691",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 50
+      },
+      "num": 197,
+      "lastSent": 1797793044178
     }
   }
 }
