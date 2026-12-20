@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "counter": 192,
+  "counter": 196,
   "welcomeSent": true,
   "jobs": {
     "web-1x5vi1l": {
@@ -26,7 +26,7 @@
         "title": "Christmas grotto elf jobs in Kingston upon Thames, Greater London",
         "company": "uk.jooble.org",
         "location": "Kingston area (web find)",
-        "summary": "Apply for Christmas grotto elf jobs in Kingston upon Thames , Greater London. Explore 335.000+ new and current Job vacancies. Competitive salary. Full-time, temporary, and part-time jobs . Fast & Free. Top employers in Kingston upon Thames , Greater London. Christmas grotto elf jobs is easy to find. Start your new career right now!",
+        "summary": "2,408+ Christmas grotto elf jobs in Kingston upon Thames , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
         "url": "https://uk.jooble.org/jobs-christmas-grotto-elf/Kingston-upon-Thames%2C-Greater-London",
         "pay": "See listing",
         "source": "web dork",
@@ -1212,10 +1212,10 @@
       "firstSeen": 1792606115029,
       "job": {
         "id": "web-wpsi6d",
-        "title": "Jobs in Worcester Park, Surrey - November 2026 - Jooble",
+        "title": "Jobs in Worcester Park, Surrey - December 2026 - Jooble",
         "company": "uk.jooble.org",
         "location": "Kingston area (web find)",
-        "summary": "Search for jobs in Worcester Park , Surrey. Explore 328.000+ current vacancies . Full-time, temporary, and part-time jobs. Competitive salary. The latest vacancies from all the top employers and leading job boards in Worcester Park , Surrey. Сompany reviews from real employees. Job email alerts. Fast & Free!",
+        "summary": "6,883+ jobs in Worcester Park , Surrey • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
         "url": "https://uk.jooble.org/jobs/Worcester-Park%2C-Surrey",
         "pay": "See listing",
         "source": "web dork",
@@ -2298,7 +2298,7 @@
         "title": "Work, Jobs in Worcester Park (with Salaries) | SimplyHired",
         "company": "simplyhired.co.uk",
         "location": "Kingston area (web find)",
-        "summary": "Discover 69382 job opportunities in Worcester Park . Apply today to advance your career with top employers.",
+        "summary": "Discover 54593 job opportunities in Worcester Park . Apply today to advance your career with top employers.",
         "url": "https://www.simplyhired.co.uk/search?l=worcester+park",
         "pay": "See listing",
         "source": "web dork",
@@ -2412,7 +2412,7 @@
         "title": "Weekend Work, Jobs in New Malden (with Salaries) | SimplyHired",
         "company": "simplyhired.co.uk",
         "location": "Kingston area (web find)",
-        "summary": "Discover 416 Weekend job opportunities in New Malden . Apply today to advance your career with top employers.",
+        "summary": "Discover 427 Weekend job opportunities in New Malden . Apply today to advance your career with top employers.",
         "url": "https://www.simplyhired.co.uk/search?q=weekend&l=new+malden",
         "pay": "See listing",
         "source": "web dork",
@@ -3980,6 +3980,74 @@
       "lastSent": 1797634529004,
       "reminders": 1,
       "lastReminded": 1797723433249
+    },
+    "web-1mxd8sy": {
+      "status": "sent",
+      "firstSeen": 1797778534073,
+      "job": {
+        "id": "web-1mxd8sy",
+        "title": "seasonal temporary jobs in Worcester Park KT4",
+        "company": "uk.indeed.com",
+        "location": "Kingston area (web find)",
+        "summary": "8,656 Seasonal Temporary jobs available in Worcester Park KT4 on Indeed.com. Apply to Randstad, Locum Meds, Recruitment Professionals Group Ltd and more companies!",
+        "url": "https://uk.indeed.com/q-seasonal-temporary-l-worcester-park-kt4-jobs.html?vjk=efbc893a18ece183",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 57
+      },
+      "num": 193,
+      "lastSent": 1797778543692
+    },
+    "web-er0nhh": {
+      "status": "sent",
+      "firstSeen": 1797778534073,
+      "job": {
+        "id": "web-er0nhh",
+        "title": "Christmas Job in Kingston upon Thames (with Salaries) - Indeed",
+        "company": "uk.indeed.com",
+        "location": "Kingston area (web find)",
+        "summary": "Apply to Christmas jobs now hiring in Kingston upon Thames on Indeed.com, the worlds largest job site.",
+        "url": "https://uk.indeed.com/q-christmas-jobs-l-kingston-upon-thames-jobs.html?vjk=391f5cf4ece9b969",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 55
+      },
+      "num": 194,
+      "lastSent": 1797778544692
+    },
+    "web-klll22": {
+      "status": "sent",
+      "firstSeen": 1797778534073,
+      "job": {
+        "id": "web-klll22",
+        "title": "20 Best santa jobs in kingston upon thames (Hiring Now!) | SimplyHired",
+        "company": "simplyhired.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "31 santa jobs available in kingston upon thames . See salaries, compare reviews, easily apply, and get hired. New santa careers in kingston upon thames are added daily on SimplyHired.com. The low-stress way to find your next santa job opportunity is on SimplyHired. There are over 31 santa careers in kingston upon thames waiting for you to apply!",
+        "url": "https://www.simplyhired.co.uk/search?q=santa&l=kingston+upon+thames",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 50
+      },
+      "num": 195,
+      "lastSent": 1797778544861
+    },
+    "web-wllqyb": {
+      "status": "sent",
+      "firstSeen": 1797778534073,
+      "job": {
+        "id": "web-wllqyb",
+        "title": "Job in Worcester Park (with Salaries) | Indeed United Kingdom",
+        "company": "uk.indeed.com",
+        "location": "Kingston area (web find)",
+        "summary": "Apply to jobs now hiring in Worcester Park on Indeed.com, the world&#x27;s largest job site.",
+        "url": "https://uk.indeed.com/l-worcester-park-jobs.html",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 40
+      },
+      "num": 196,
+      "lastSent": 1797778545113
     }
   }
 }
