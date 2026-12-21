@@ -2960,10 +2960,10 @@
       "firstSeen": 1794583978641,
       "job": {
         "id": "web-17d157y",
-        "title": "Seasonal jobs in Kingston upon Thames, Greater London - November 2026 ...",
+        "title": "Seasonal jobs in Kingston upon Thames, Greater London - December 2026 ...",
         "company": "cv-library.co.uk",
         "location": "Kingston area (web find)",
-        "summary": "Find 231 live Seasonal jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
+        "summary": "Find 209 live Seasonal jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
         "url": "https://www.cv-library.co.uk/seasonal-jobs-in-kingston-upon-thames?jobId=225766286&locationHash=location.2wln3Ynp7H9johxvShwvQ0cs4Lj&search_id=search.01M6VBS3NM4J644FZ60PNXN4RP",
         "pay": "See listing",
         "source": "web dork",
@@ -3864,8 +3864,8 @@
       },
       "num": 186,
       "lastSent": 1797414865205,
-      "reminders": 4,
-      "lastReminded": 1797804134760
+      "reminders": 5,
+      "lastReminded": 1797895715933
     },
     "web-slyio3": {
       "status": "sent",
@@ -4053,7 +4053,9 @@
         "score": 40
       },
       "num": 196,
-      "lastSent": 1797778545113
+      "lastSent": 1797778545113,
+      "reminders": 1,
+      "lastReminded": 1797895715132
     },
     "web-1w2fesr": {
       "status": "sent",
@@ -4063,14 +4065,16 @@
         "title": "Job vacancy: Recovery Support Worker, South West London and St George&#x27;s ...",
         "company": "healthjobsuk.com",
         "location": "Kingston area (web find)",
-        "summary": "South West London and St George&#x27;s Mental Health NHS Trust has a rich history, well-established community links and an international reputation. We provide a full range of local mental health services to the Kingston, Merton, Richmond, Sutton and Wandsworth London boroughs, as well as specialist forensic mental health services, including specialised services such as national deaf adults and ...",
+        "summary": "Main area Integrated Recovery Hub Grade NHS AfC: Band 4 Contract Permanent Hours Full time - 37.5 hours per week Job ref 294-COMM-8503691-EB Employer South West London and St George&#x27;s Mental Health NHS Trust Employer type NHS Site Tolworth Hospital Town Tolworth Salary £33,262 - £36,027 per annum inclusive of outer London HCAS Salary period Yearly Closing Today at 23:59",
         "url": "https://www.healthjobsuk.com/job/UK/London/Tolworth/South_West_London_St_Georges_Mental_Health_NHS_Trust/Integrated_Recovery_Hub/Integrated_Recovery_Hub-v8503691",
         "pay": "See listing",
         "source": "web dork",
         "score": 50
       },
       "num": 197,
-      "lastSent": 1797793044178
+      "lastSent": 1797793044178,
+      "reminders": 1,
+      "lastReminded": 1797895715690
     }
   }
 }
