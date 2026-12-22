@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "counter": 202,
+  "counter": 203,
   "welcomeSent": true,
   "jobs": {
     "web-1x5vi1l": {
@@ -11,7 +11,7 @@
         "title": "Temporary christmas jobs in Kingston upon Thames, Greater London",
         "company": "uk.jooble.org",
         "location": "Kingston area (web find)",
-        "summary": "2,320+ Temporary christmas jobs in Kingston upon Thames , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
+        "summary": "2,442+ Temporary christmas jobs in Kingston upon Thames , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
         "url": "https://uk.jooble.org/jobs-temporary-christmas/Kingston-upon-Thames%2C-Greater-London",
         "pay": "See listing",
         "source": "web dork",
@@ -2564,7 +2564,7 @@
         "title": "Urgent! Christmas temp jobs in Kingston upon Thames, Greater ... - Jooble",
         "company": "uk.jooble.org",
         "location": "Kingston area (web find)",
-        "summary": "2,512+ Christmas temp jobs in Kingston upon Thames , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
+        "summary": "2,442+ Christmas temp jobs in Kingston upon Thames , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
         "url": "https://uk.jooble.org/jobs-christmas-temp/kingston-upon-thames%2C-greater-london",
         "pay": "See listing",
         "source": "web dork",
@@ -3997,8 +3997,8 @@
       },
       "num": 193,
       "lastSent": 1797778543692,
-      "reminders": 1,
-      "lastReminded": 1797872432013
+      "reminders": 2,
+      "lastReminded": 1797963877220
     },
     "web-er0nhh": {
       "status": "sent",
@@ -4016,8 +4016,8 @@
       },
       "num": 194,
       "lastSent": 1797778544692,
-      "reminders": 1,
-      "lastReminded": 1797872433040
+      "reminders": 2,
+      "lastReminded": 1797963877396
     },
     "web-klll22": {
       "status": "sent",
@@ -4035,8 +4035,8 @@
       },
       "num": 195,
       "lastSent": 1797778544861,
-      "reminders": 1,
-      "lastReminded": 1797872433803
+      "reminders": 2,
+      "lastReminded": 1797963877536
     },
     "web-wllqyb": {
       "status": "sent",
@@ -4160,6 +4160,23 @@
       },
       "num": 202,
       "lastSent": 1797912168837
+    },
+    "web-1kzhoiw": {
+      "status": "sent",
+      "firstSeen": 1797963857933,
+      "job": {
+        "id": "web-1kzhoiw",
+        "title": "Join Our Team Today! - Tolworth Girls&#x27; School & Sixth Form",
+        "company": "tolworthgirlsschool.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Explore current vacancies at Tolworth Girls&#x27; School & Sixth Form. Find teaching and support staff opportunities within a community dedicated to student success.",
+        "url": "https://www.tolworthgirlsschool.co.uk/vacancies/",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 50
+      },
+      "num": 203,
+      "lastSent": 1797963876537
     }
   }
 }
