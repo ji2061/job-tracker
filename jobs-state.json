@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "counter": 203,
+  "counter": 207,
   "welcomeSent": true,
   "jobs": {
     "web-1x5vi1l": {
@@ -3321,10 +3321,10 @@
       "firstSeen": 1794822994782,
       "job": {
         "id": "web-1sdcmgw",
-        "title": "6,451 Retail jobs in Kingston upon Thames, England",
+        "title": "3,692 Retail jobs in Kingston upon Thames, England",
         "company": "glassdoor.co.uk",
         "location": "Kingston area (web find)",
-        "summary": "Search Retail jobs in Kingston upon Thames , England with company ratings and salaries. 6,451 open jobs for Retail in Kingston upon Thames .",
+        "summary": "Search Retail jobs in Kingston upon Thames , England with company ratings and salaries. 3,692 open jobs for Retail in Kingston upon Thames .",
         "url": "https://www.glassdoor.co.uk/Job/kingston-upon-thames-england-retail-jobs-SRCH_IL.0,28_IC3288244_KO29,35.htm",
         "pay": "See listing",
         "source": "web dork",
@@ -3948,10 +3948,10 @@
       "firstSeen": 1797414852626,
       "job": {
         "id": "web-24egz0",
-        "title": "222,675 Kingston upon Thames, England jobs - Glassdoor",
+        "title": "215,635 Kingston upon Thames, England jobs - Glassdoor",
         "company": "glassdoor.co.uk",
         "location": "Kingston area (web find)",
-        "summary": "Search jobs in Kingston upon Thames , England. Get the right job in Kingston upon Thames with company ratings and salaries. 222,675 open jobs in Kingston upon Thames . Get hired!",
+        "summary": "Search jobs in Kingston upon Thames , England. Get the right job in Kingston upon Thames with company ratings and salaries. 215,635 open jobs in Kingston upon Thames . Get hired!",
         "url": "https://www.glassdoor.co.uk/Job/kingston-upon-thames-jobs-SRCH_IL.0,20_IC3288244.htm",
         "pay": "See listing",
         "source": "web dork",
@@ -4177,6 +4177,74 @@
       },
       "num": 203,
       "lastSent": 1797963876537
+    },
+    "web-1xhauqs": {
+      "status": "sent",
+      "firstSeen": 1797981796545,
+      "job": {
+        "id": "web-1xhauqs",
+        "title": "Christmas work jobs in Surbiton, Greater London - Jooble",
+        "company": "uk.jooble.org",
+        "location": "Kingston area (web find)",
+        "summary": "2,625+ Christmas work jobs in Surbiton , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
+        "url": "https://uk.jooble.org/jobs-christmas-work/Surbiton%2C-Greater-London",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 73
+      },
+      "num": 204,
+      "lastSent": 1797981805433
+    },
+    "web-1bcbixu": {
+      "status": "sent",
+      "firstSeen": 1797981796545,
+      "job": {
+        "id": "web-1bcbixu",
+        "title": "Seasonal jobs in Kingston upon Thames, Greater London - October 2026 ...",
+        "company": "cv-library.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Find 258 live Seasonal jobs in Kingston upon Thames , Greater London on www. CV -library.co.uk.",
+        "url": "https://www.cv-library.co.uk/seasonal-jobs-in-kingston-upon-thames?jobId=225716698&locationHash=location.2wln3Ynp7H9johxvShwvQ0cs4Lj&search_id=search.01M5V9ZSKE3A59C5D9H6EAG46P",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 65
+      },
+      "num": 205,
+      "lastSent": 1797981805818
+    },
+    "web-11mat8g": {
+      "status": "sent",
+      "firstSeen": 1797981796545,
+      "job": {
+        "id": "web-11mat8g",
+        "title": "Urgent Care Practitioner | Kingston Hospital NHS Foundation Trust",
+        "company": "findajob.dwp.gov.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Kingston Hospital NHS Foundation Trust is a district general hospital situated in a beautiful and remarkable part of the country - close to London yet surrounded by royal parks, historic buildings and the River Thames . We are located on a single site in Kingston upon Thames , Surrey and run several outpatient clinics in neighbouring areas including Raynes Park Health Centre and Teddington ...",
+        "url": "https://findajob.dwp.gov.uk/details/15110402",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 50
+      },
+      "num": 206,
+      "lastSent": 1797981805986
+    },
+    "web-zybqr1": {
+      "status": "sent",
+      "firstSeen": 1797981796545,
+      "job": {
+        "id": "web-zybqr1",
+        "title": "1,298 Retail sales jobs in Kingston upon Thames, England",
+        "company": "glassdoor.co.uk",
+        "location": "Kingston area (web find)",
+        "summary": "Search Retail sales jobs in Kingston upon Thames , England with company ratings & salaries. 1,298 open jobs for Retail sales in Kingston upon Thames .",
+        "url": "https://www.glassdoor.co.uk/Job/kingston-upon-thames-retail-sales-jobs-SRCH_IL.0,20_IC3288244_KO21,33.htm",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 50
+      },
+      "num": 207,
+      "lastSent": 1797981806156
     }
   }
 }
