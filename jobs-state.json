@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "counter": 208,
+  "counter": 209,
   "welcomeSent": true,
   "jobs": {
     "web-1x5vi1l": {
@@ -3921,8 +3921,8 @@
       },
       "num": 189,
       "lastSent": 1797414866142,
-      "reminders": 5,
-      "lastReminded": 1797940325923
+      "reminders": 6,
+      "lastReminded": 1798104853161
     },
     "web-4rr7of": {
       "status": "sent",
@@ -3940,8 +3940,8 @@
       },
       "num": 190,
       "lastSent": 1797414866417,
-      "reminders": 5,
-      "lastReminded": 1797940326484
+      "reminders": 6,
+      "lastReminded": 1798104853330
     },
     "web-24egz0": {
       "status": "sent",
@@ -4198,7 +4198,7 @@
         "title": "Christmas work jobs in Surbiton, Greater London - Jooble",
         "company": "uk.jooble.org",
         "location": "Kingston area (web find)",
-        "summary": "2,625+ Christmas work jobs in Surbiton , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
+        "summary": "2,702+ Christmas work jobs in Surbiton , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
         "url": "https://uk.jooble.org/jobs-christmas-work/Surbiton%2C-Greater-London",
         "pay": "See listing",
         "source": "web dork",
@@ -4262,7 +4262,9 @@
         "score": 50
       },
       "num": 207,
-      "lastSent": 1797981806156
+      "lastSent": 1797981806156,
+      "reminders": 1,
+      "lastReminded": 1798104853027
     },
     "web-1no4zoq": {
       "status": "sent",
@@ -4280,6 +4282,23 @@
       },
       "num": 208,
       "lastSent": 1798047583155
+    },
+    "web-11907rb": {
+      "status": "sent",
+      "firstSeen": 1798104844490,
+      "job": {
+        "id": "web-11907rb",
+        "title": "Urgent! Retail jobs in Surbiton, Greater London - Jooble",
+        "company": "uk.jooble.org",
+        "location": "Kingston area (web find)",
+        "summary": "1,079+ Retail jobs in Surbiton , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
+        "url": "https://uk.jooble.org/jobs-retail/Surbiton%2C-Greater-London",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 58
+      },
+      "num": 209,
+      "lastSent": 1798104852279
     }
   }
 }
