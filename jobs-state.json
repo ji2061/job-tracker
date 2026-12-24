@@ -4205,7 +4205,9 @@
         "score": 73
       },
       "num": 204,
-      "lastSent": 1797981805433
+      "lastSent": 1797981805433,
+      "reminders": 1,
+      "lastReminded": 1798080550452
     },
     "web-1bcbixu": {
       "status": "sent",
@@ -4222,7 +4224,9 @@
         "score": 65
       },
       "num": 205,
-      "lastSent": 1797981805818
+      "lastSent": 1797981805818,
+      "reminders": 1,
+      "lastReminded": 1798080551862
     },
     "web-11mat8g": {
       "status": "sent",
@@ -4239,7 +4243,9 @@
         "score": 50
       },
       "num": 206,
-      "lastSent": 1797981805986
+      "lastSent": 1797981805986,
+      "reminders": 1,
+      "lastReminded": 1798080552050
     },
     "web-zybqr1": {
       "status": "sent",
