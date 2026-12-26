@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "counter": 209,
+  "counter": 211,
   "welcomeSent": true,
   "jobs": {
     "web-1x5vi1l": {
@@ -11,7 +11,7 @@
         "title": "Urgent! Temporary christmas jobs in Kingston upon Thames ... - Jooble",
         "company": "uk.jooble.org",
         "location": "Kingston area (web find)",
-        "summary": "2,516+ Temporary christmas jobs in Kingston upon Thames , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
+        "summary": "2,517+ Temporary christmas jobs in Kingston upon Thames , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
         "url": "https://uk.jooble.org/jobs-temporary-christmas/Kingston-upon-Thames%2C-Greater-London",
         "pay": "See listing",
         "source": "web dork",
@@ -71,7 +71,7 @@
         "title": "christmas temporary jobs in kingston upon thames",
         "company": "simplyhired.co.uk",
         "location": "Kingston area (web find)",
-        "summary": "Discover 42 Christmas temporary job opportunities in Kingston Upon Thames . Apply today to advance your career with top employers.",
+        "summary": "Discover 41 Christmas temporary job opportunities in Kingston Upon Thames . Apply today to advance your career with top employers.",
         "url": "https://www.simplyhired.co.uk/search?q=christmas+temporary&l=kingston+upon+thames",
         "pay": "See listing",
         "source": "web dork",
@@ -4198,7 +4198,7 @@
         "title": "Christmas work jobs in Surbiton, Greater London - Jooble",
         "company": "uk.jooble.org",
         "location": "Kingston area (web find)",
-        "summary": "2,702+ Christmas work jobs in Surbiton , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
+        "summary": "2,656+ Christmas work jobs in Surbiton , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
         "url": "https://uk.jooble.org/jobs-christmas-work/Surbiton%2C-Greater-London",
         "pay": "See listing",
         "source": "web dork",
@@ -4206,8 +4206,8 @@
       },
       "num": 204,
       "lastSent": 1797981805433,
-      "reminders": 1,
-      "lastReminded": 1798080550452
+      "reminders": 2,
+      "lastReminded": 1798246124647
     },
     "web-1bcbixu": {
       "status": "sent",
@@ -4225,8 +4225,8 @@
       },
       "num": 205,
       "lastSent": 1797981805818,
-      "reminders": 1,
-      "lastReminded": 1798080551862
+      "reminders": 2,
+      "lastReminded": 1798246124809
     },
     "web-11mat8g": {
       "status": "sent",
@@ -4244,8 +4244,8 @@
       },
       "num": 206,
       "lastSent": 1797981805986,
-      "reminders": 1,
-      "lastReminded": 1798080552050
+      "reminders": 2,
+      "lastReminded": 1798246124983
     },
     "web-zybqr1": {
       "status": "sent",
@@ -4303,6 +4303,40 @@
       "lastSent": 1798104852279,
       "reminders": 1,
       "lastReminded": 1798213898547
+    },
+    "web-y5qikp": {
+      "status": "sent",
+      "firstSeen": 1798246104831,
+      "job": {
+        "id": "web-y5qikp",
+        "title": "Christmas jobs in Kingston upon Thames, Greater London",
+        "company": "uk.jooble.org",
+        "location": "Kingston area (web find)",
+        "summary": "2,391+ Christmas jobs in Kingston upon Thames , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
+        "url": "https://uk.jooble.org/jobs-christmas/Kingston-upon-Thames%2C-Greater-London",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 73
+      },
+      "num": 210,
+      "lastSent": 1798246123267
+    },
+    "web-1ej8g61": {
+      "status": "sent",
+      "firstSeen": 1798246104831,
+      "job": {
+        "id": "web-1ej8g61",
+        "title": "Christmas Temporary Job in Surbiton (with Salaries) - Indeed",
+        "company": "uk.indeed.com",
+        "location": "Kingston area (web find)",
+        "summary": "42 Christmas Temporary jobs available in Surbiton on Indeed.com. Apply to YoungCapital, 24 Seven, ANGARD STAFFING and more companies!",
+        "url": "https://uk.indeed.com/q-christmas-temporary-l-surbiton-jobs.html",
+        "pay": "See listing",
+        "source": "web dork",
+        "score": 57
+      },
+      "num": 211,
+      "lastSent": 1798246124448
     }
   }
 }
