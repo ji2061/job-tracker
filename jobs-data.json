@@ -1,7 +1,7 @@
 {
-  "updatedAt": "26 Dec 2026",
+  "updatedAt": "27 Dec 2026",
   "location": "KT1 3HZ · bus-only · 16+",
-  "note": "Tonight's scrape found nothing new - showing previous results.",
+  "note": "No keys set (REED_API_KEY, ADZUNA_APP_ID + ADZUNA_APP_KEY) - add them as GitHub repo secrets for live results.",
   "jobs": [
     {
       "id": "web-1x5vi1l",
@@ -20,16 +20,6 @@
       "location": "Kingston area (web find)",
       "summary": "2,391+ Christmas jobs in Kingston upon Thames , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
       "url": "https://uk.jooble.org/jobs-christmas/Kingston-upon-Thames%2C-Greater-London",
-      "pay": "See listing",
-      "source": "web dork"
-    },
-    {
-      "id": "web-1559yf9",
-      "title": "Christmas Customer Assistant - Food - Tolworth Simply Food",
-      "company": "jobs.marksandspencer.com",
-      "location": "Kingston area (web find)",
-      "summary": "Christmas Customer Assistant - Food - Tolworth Simply Food In Store Tolworth Surbiton , Greater London Part Time Temporary Contract end date: 26/12/2026",
-      "url": "https://jobs.marksandspencer.com/job-search/in-store/surbiton-greater-london/christmas-customer-assistant-food-tolworth-simply-food/300008385010503",
       "pay": "See listing",
       "source": "web dork"
     },
@@ -84,26 +74,6 @@
       "source": "web dork"
     },
     {
-      "id": "web-da2p64",
-      "title": "christmas retail jobs in Kingston upon Thames",
-      "company": "uk.indeed.com",
-      "location": "Kingston area (web find)",
-      "summary": "Explore part-time and full-time Christmas Retail job openings near you. Enjoy hourly pay, flexible scheduling, and opportunities to grow. Apply on Indeed today!",
-      "url": "https://uk.indeed.com/q-christmas-retail-l-kingston-upon-thames-jobs.html",
-      "pay": "See listing",
-      "source": "web dork"
-    },
-    {
-      "id": "web-11907rb",
-      "title": "Retail jobs in Surbiton, Greater London - Jooble",
-      "company": "uk.jooble.org",
-      "location": "Kingston area (web find)",
-      "summary": "968+ Retail jobs in Surbiton , Greater London • Competitive Pay • Full-time, temporary & part-time openings • Top employers • Find jobs on Jooble!",
-      "url": "https://uk.jooble.org/jobs-retail/Surbiton%2C-Greater-London",
-      "pay": "See listing",
-      "source": "web dork"
-    },
-    {
       "id": "web-1icbwml",
       "title": "Christmas Temporary Job in Kingston upon Thames (with Salaries ... - Indeed",
       "company": "uk.indeed.com",
@@ -114,12 +84,22 @@
       "source": "web dork"
     },
     {
-      "id": "web-1ej8g61",
-      "title": "Christmas Temporary Job in Surbiton (with Salaries) - Indeed",
+      "id": "web-er0nhh",
+      "title": "Christmas Job in Kingston upon Thames (with Salaries) - Indeed",
       "company": "uk.indeed.com",
       "location": "Kingston area (web find)",
-      "summary": "42 Christmas Temporary jobs available in Surbiton on Indeed.com. Apply to YoungCapital, 24 Seven, ANGARD STAFFING and more companies!",
-      "url": "https://uk.indeed.com/q-christmas-temporary-l-surbiton-jobs.html",
+      "summary": "Apply to Christmas jobs now hiring in Kingston upon Thames on Indeed.com, the worlds largest job site.",
+      "url": "https://uk.indeed.com/q-christmas-jobs-l-kingston-upon-thames-jobs.html?vjk=391f5cf4ece9b969",
+      "pay": "See listing",
+      "source": "web dork"
+    },
+    {
+      "id": "web-jj04qi",
+      "title": "Christmas Jobs in Kingston Upon Thames - Updated Daily | Christmas Job ...",
+      "company": "totaljobs.com",
+      "location": "Kingston area (web find)",
+      "summary": "266 Christmas jobs in Kingston Upon Thames on totaljobs. Get instant job matches for companies hiring now for Christmas jobs in Kingston Upon Thames like Sales Advising, Management, Nursery and more. We&#x27;ll get you noticed.",
+      "url": "https://www.totaljobs.com/jobs/christmas/in-kingston-upon-thames",
       "pay": "See listing",
       "source": "web dork"
     }
